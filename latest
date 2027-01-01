@@ -1,17 +1,14 @@
-uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtxvRj3Qw
+u70kFG6PgU0S_DPX3NKkGMdm5Ax_Xu5Tr6UzTJXD2P4Q_2enXpgcuKfm69I8ya8ocjrem66YOLpymD_C5-Tigg
 {
- "version": "1.4.1",
+ "version": "1.5.0",
  "notes": [
-  "보낸 말은 곧바로 시작합니다. 같은 폴더에서 다른 작업이 돌고 있어도, 폴더를 고르지 않아도 됩니다",
-  "기다리거나 막히면 왜 그런지와 무엇을 누르면 되는지가 바로 보이고, 총괄도 바로 알려 줍니다",
-  "일하는 중에도 권한을 바꿀 수 있고, 바꾸면 막혀 있던 작업이 이어집니다",
-  "새 프로젝트의 기본 권한이 '자동'이 되었습니다(지금 프로젝트는 그대로). '자동'을 못 쓰는 Claude Code에서는 전처럼 물어보고 그 까닭을 알려 줍니다",
-  "답 속의 그림과 영상이 대화에 바로 보입니다",
-  "멈춰도 기다리던 말이 사라지지 않습니다. 말마다 바로 보내거나 지울 수 있고, 누르기 전에는 저절로 가지 않습니다",
-  "보낸 사진이 내 말 안에 보입니다",
-  "함께 일하는 작업을 되돌려도 다른 작업이 고친 것은 남습니다",
-  "아주 큰 폴더에서도 바로 시작합니다. 되돌릴 수 없는 폴더는 미리 알려 줍니다",
-  "모델 고르기가 새 작업에서도 잘 보이고, 작업은 가장 새로운 모델로 시작합니다"
+  "일하는 중에 덧붙인 말을 Claude가 건너뛰던 문제를 줄였습니다. 총괄이 시작한다고 말하고 작업을 만들지 않던 드문 문제도 고쳤습니다.",
+  "하던 일은 그대로 두고 물어보기: 입력칸에서 /btw 뒤에 물어볼 것을 적거나 ＋ 메뉴에서 '곁질문'을 고르세요. 답은 입력칸 위에 바로 나오고, 일하던 AI는 멈추지 않습니다.",
+  "이전 말로 돌아가 다시 하기: 내가 한 말에 마우스를 올리고 연필을 누르면 그 말을 고쳐서 거기부터 다시 합니다. 그 뒤에 바뀐 파일도 되돌릴 수 있고, 지금까지의 대화는 지워지지 않습니다.",
+  "말로 예약하기: 총괄에게 \"매일 아침 9시에 정리해 줘\", \"빌드가 될 때까지 10분마다 확인해 줘\"처럼 말하면 됩니다. 예약은 대화에서 바로 지울 수 있습니다.",
+  "대화 내용에서 찾기: Ctrl+K는 모든 대화에서, Ctrl+F는 지금 보는 대화에서 찾습니다.",
+  "프로젝트마다 쓸 계정을 고를 수 있습니다. 프로젝트 설정에서 정합니다.",
+  "고친 것: 차례가 바뀌는 순간에 누른 멈추기, 이어 맡긴 일의 시간과 파일 수, 새 프로젝트에 앞서 고른 폴더가 남던 것"
  ],
  "files": {
   "windows": [
@@ -43,18 +40,18 @@ uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtx
    {
     "name": "saku-cli.exe",
     "at": "windows-saku-cli.exe",
-    "sha256": "4d564796deca42511c81d55061598687e569880cc15cdd766d90a41976076abd"
+    "sha256": "ec57faf7aa6f83b675ace2b2bffb5bfde3960e15b487e2df8c80560441ea3e57"
    },
    {
     "name": "saku-window.exe",
     "at": "windows-saku-window.exe",
-    "sha256": "3f055ef65c3fd1f3d7dc99d8f52465472eabd969c91603650241553d5641cc49",
+    "sha256": "829664bbc10630cb3cbc64ec468bdec2b7a0341eea2b8f8d500953e72b3c2a2b",
     "run": true
    },
    {
     "name": "saku.exe",
     "at": "windows-saku.exe",
-    "sha256": "d514c51644abfb67c390a3192faba8df4ad3b586c05314d0597f3a7a1bc63684"
+    "sha256": "8068c77d5cc3169f7cc1ff185c277c039c17a3b19b314627ffd27c60832f7031"
    },
    {
     "name": "screen/LICENSE",
@@ -91,7 +88,7 @@ uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtx
    {
     "name": "saku",
     "at": "linux-saku",
-    "sha256": "1acb28357d9ef7a26a6f7feaae33f144603beaed407db2f6fd934910bc5144c7",
+    "sha256": "9482bb4acdfedff0c673442321611b7928ff2ec9d2779750d0eade9d14c5fc6b",
     "run": true
    }
   ],
@@ -114,7 +111,7 @@ uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtx
    {
     "name": "saku",
     "at": "mac-apple-silicon-saku",
-    "sha256": "76d608cabfcb512d85db45bcaaf054825d6bc454ccccb2607e954558b4b9452a",
+    "sha256": "dc9c827e4af73a3b3746f0126b9be928f0adedc0e03616b2c7ff9b57d8ebfa10",
     "run": true
    }
   ],
@@ -137,7 +134,7 @@ uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtx
    {
     "name": "saku",
     "at": "mac-intel-saku",
-    "sha256": "3bf2a6908d803695c8e683ffa1aa9080074837a7a2fe13eea4ea8615dde8f425",
+    "sha256": "b604e9b4a8868442b57a2492232528ff92ef6186e3f256d622cb2341bc79dd3e",
     "run": true
    }
   ]
