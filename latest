@@ -1,13 +1,18 @@
-ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUdjQAaMA
+5LEY2-ZHOFkUUwSj68i6963z1STGGU3we3gxSk6EGViAoRlBjlCF80SVrpiPRk6B3bVPfIsVNf-TEhl92r0ycA
 {
- "version": "1.2.2",
+ "version": "1.3.0",
  "notes": [
-  "프로젝트를 삭제하거나 작업을 되돌릴 때 내 파일이 함께 사라질 수 있던 문제를 고쳤습니다.",
-  "'읽기만'으로 둔 프로젝트의 권한이 저절로 풀리던 문제를 고쳤습니다.",
-  "멈춘 작업이 다시 시작되거나 끝난 작업이 계속 기다리던 문제를 고쳤습니다.",
-  "총괄이 묻는 것이 화면에 나오고, 작업에 바로 한 말의 답도 총괄 대화에 나옵니다.",
-  "보내는 사이에 이어 적은 글이 지워지지 않습니다.",
-  "Program Files 폴더에 두어도 앱 안에서 업데이트할 수 있습니다."
+  "윈도우의 창을 새로 만들었습니다. 브라우저 없이 화면을 직접 그려서 훨씬 빨리 켜지고 메모리를 덜 씁니다. 생김새와 쓰는 법은 그대로입니다.",
+  "오른쪽 작업판과 왼쪽 목록의 경계를 끌어 너비를 바꿀 수 있습니다. 두 번 누르면 원래 너비로 돌아갑니다.",
+  "새 창이 열리지 않는 컴퓨터에서는 저절로 예전 방식의 창이 열립니다.",
+  "AI의 말이 화면에 더 빨리 뜹니다.",
+  "허락 없이 명령이 돌거나 파일이 쓰일 수 있던 드문 틈을 막았습니다.",
+  "휴대폰에서 '모든 명령 허용' 프로젝트의 작업을 되돌리거나 적용할 수 있던 것을 막았습니다.",
+  "멈춘 직후나 한꺼번에 여러 말을 보낼 때, Saku를 끄는 순간에 말이 사라질 수 있던 문제를 고쳤습니다.",
+  "되돌리기가 더 빠르고 정확해졌습니다. 파일의 줄 끝이 그대로이고, 명령으로 바뀐 파일도 알아봅니다.",
+  "지운 작업이 다시 시작되거나 붙인 사진이 남던 문제, 다른 폴더의 Saku를 잘못 끌 수 있던 문제를 고쳤습니다.",
+  "로그인이 풀린 계정에 로그인 단추가 바로 보입니다.",
+  "각진 트랙 디자인은 이제 휴대폰과 브라우저에서만 고를 수 있습니다."
  ],
  "files": {
   "windows": [
@@ -19,7 +24,7 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "LICENSES.txt",
     "at": "windows-LICENSES.txt",
-    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+    "sha256": "416d60948b472e65b62f320bfed8465706e27b269823d942f7d2e54f5971610e"
    },
    {
     "name": "OFL.txt",
@@ -29,7 +34,7 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "README.md",
     "at": "windows-README.md",
-    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
+    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
    },
    {
     "name": "WebView2Loader.dll",
@@ -39,12 +44,18 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "saku-cli.exe",
     "at": "windows-saku-cli.exe",
-    "sha256": "52745db8b9e294a919c49aecc62d18a30e22356244034ccdb383cee83c60a9c7"
+    "sha256": "83e9bbc06a5df1891889fbb410a0951801062368e6b0b19f733609be0db78a12"
+   },
+   {
+    "name": "saku-window.exe",
+    "at": "windows-saku-window.exe",
+    "sha256": "bba5beecba3b1b17bb2dd518df41f0122ab653878e02bb3b2ec14b58d4c4716a",
+    "run": true
    },
    {
     "name": "saku.exe",
     "at": "windows-saku.exe",
-    "sha256": "ee65d928d32b17948006b3393c44c0b62b29632dfe26b892ead5a2c069ac55eb"
+    "sha256": "0a18cb769fbbe37551f5a99daa9aa0e1fa8be7fd15d5c252bfd78764adb5231e"
    },
    {
     "name": "screen/LICENSE",
@@ -66,7 +77,7 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "LICENSES.txt",
     "at": "linux-LICENSES.txt",
-    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+    "sha256": "416d60948b472e65b62f320bfed8465706e27b269823d942f7d2e54f5971610e"
    },
    {
     "name": "OFL.txt",
@@ -76,12 +87,12 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "README.md",
     "at": "linux-README.md",
-    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
+    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
    },
    {
     "name": "saku",
     "at": "linux-saku",
-    "sha256": "93f90dafd0aac9d763643a1e9b42fd253ada36a10b126269fe89185c873dfc6e",
+    "sha256": "6a4e5d49eb4d4102cfa4d96d3f17409e12fb159b3392d3c97ec15c3009e9e942",
     "run": true
    }
   ],
@@ -89,7 +100,7 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "LICENSES.txt",
     "at": "mac-apple-silicon-LICENSES.txt",
-    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+    "sha256": "416d60948b472e65b62f320bfed8465706e27b269823d942f7d2e54f5971610e"
    },
    {
     "name": "OFL.txt",
@@ -99,12 +110,12 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "README.md",
     "at": "mac-apple-silicon-README.md",
-    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
+    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
    },
    {
     "name": "saku",
     "at": "mac-apple-silicon-saku",
-    "sha256": "3aeabe5ee6171d60efce06b526264df02bc19c04e7c526c377c7833c244770cf",
+    "sha256": "6ef33f19cfcfeec6174564f9d2de26daa21fcfa9e467bf43649b662766c6ecfc",
     "run": true
    }
   ],
@@ -112,7 +123,7 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "LICENSES.txt",
     "at": "mac-intel-LICENSES.txt",
-    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+    "sha256": "416d60948b472e65b62f320bfed8465706e27b269823d942f7d2e54f5971610e"
    },
    {
     "name": "OFL.txt",
@@ -122,12 +133,12 @@ ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUd
    {
     "name": "README.md",
     "at": "mac-intel-README.md",
-    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
+    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
    },
    {
     "name": "saku",
     "at": "mac-intel-saku",
-    "sha256": "0f4a232f0d1ff543f7add98929b92d13718405691ac782e78532644d5d3104f6",
+    "sha256": "300186f2ff1c0cd63d18afe227eee42bf84da8d0ef9ac1ab9060ce68a17f523a",
     "run": true
    }
   ]
