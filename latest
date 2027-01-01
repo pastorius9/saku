@@ -1,0 +1,134 @@
+idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtTwZnFTg
+{
+ "version": "1.2.1",
+ "notes": [
+  "앱 안에서 업데이트합니다. 다음부터는 다시 설치하지 않아도 됩니다.",
+  "작업이 끝나거나 답이 필요할 때 휴대폰으로 알림을 받습니다. (Tailscale 필요)",
+  "다음에 시킬 만한 말이 빈 입력칸에 흐리게 나오고, Tab을 누르면 채워집니다.",
+  "휴대폰을 접거나 펼쳐도 쓰던 글과 보던 자리가 그대로입니다.",
+  "영상처럼 큰 파일이 많은 폴더에서 작업이 빨리 시작됩니다."
+ ],
+ "files": {
+  "windows": [
+   {
+    "name": "LICENSE-WebView2Loader.txt",
+    "at": "windows-LICENSE-WebView2Loader.txt",
+    "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+   },
+   {
+    "name": "LICENSES.txt",
+    "at": "windows-LICENSES.txt",
+    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+   },
+   {
+    "name": "OFL.txt",
+    "at": "windows-OFL.txt",
+    "sha256": "db345ad0216d0b73ba5dd3a540507281da6695f234e0a4e70cf2e1a8f30d4331"
+   },
+   {
+    "name": "README.md",
+    "at": "windows-README.md",
+    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+   },
+   {
+    "name": "WebView2Loader.dll",
+    "at": "windows-WebView2Loader.dll",
+    "sha256": "dd047a017443d2464760e48a135908e95a87d4b2a08e12e2b60ce54d94596044"
+   },
+   {
+    "name": "saku-cli.exe",
+    "at": "windows-saku-cli.exe",
+    "sha256": "825fff36420ac0ba4a223d3fa485545cf6f5a67b8d22b53dd9874a4a9e34de56"
+   },
+   {
+    "name": "saku.exe",
+    "at": "windows-saku.exe",
+    "sha256": "390550547e98aae5b8ec8ef6368f5bc8eb34c3d94898be0685c82be37b9fd86e"
+   },
+   {
+    "name": "screen/LICENSE",
+    "at": "windows-screen-LICENSE",
+    "sha256": "d0a32419a44fa38d5023d1431dfcbedd1457eb5e7b2e6c7c87ca064facb41b41"
+   },
+   {
+    "name": "screen/THIRD_PARTY_NOTICES.md",
+    "at": "windows-screen-THIRD_PARTY_NOTICES.md",
+    "sha256": "bd142f2ece9af16b8218377c48ff9119642a202301df1ac71126771e9ae8721a"
+   },
+   {
+    "name": "screen/cua-driver.exe",
+    "at": "windows-screen-cua-driver.exe",
+    "sha256": "0e8f9d47f3200a99f0b1be3d3cd82f61b1ca91e4dfc1af135aea4361ed7c39f9"
+   }
+  ],
+  "linux": [
+   {
+    "name": "LICENSES.txt",
+    "at": "linux-LICENSES.txt",
+    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+   },
+   {
+    "name": "OFL.txt",
+    "at": "linux-OFL.txt",
+    "sha256": "db345ad0216d0b73ba5dd3a540507281da6695f234e0a4e70cf2e1a8f30d4331"
+   },
+   {
+    "name": "README.md",
+    "at": "linux-README.md",
+    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+   },
+   {
+    "name": "saku",
+    "at": "linux-saku",
+    "sha256": "690dbbcc3aa2e83b10073c3522a795efd09e59efe825d4820cb88a0c712495e1",
+    "run": true
+   }
+  ],
+  "mac-apple-silicon": [
+   {
+    "name": "LICENSES.txt",
+    "at": "mac-apple-silicon-LICENSES.txt",
+    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+   },
+   {
+    "name": "OFL.txt",
+    "at": "mac-apple-silicon-OFL.txt",
+    "sha256": "db345ad0216d0b73ba5dd3a540507281da6695f234e0a4e70cf2e1a8f30d4331"
+   },
+   {
+    "name": "README.md",
+    "at": "mac-apple-silicon-README.md",
+    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+   },
+   {
+    "name": "saku",
+    "at": "mac-apple-silicon-saku",
+    "sha256": "e70ad02ac89f03bdd950f3c08f858575f2cddf309e14ff4b7ffe2b2c6f544406",
+    "run": true
+   }
+  ],
+  "mac-intel": [
+   {
+    "name": "LICENSES.txt",
+    "at": "mac-intel-LICENSES.txt",
+    "sha256": "9314f87622e1b0d834d6eea13aff80fae3bb303f1a484031b23332736a57e7a0"
+   },
+   {
+    "name": "OFL.txt",
+    "at": "mac-intel-OFL.txt",
+    "sha256": "db345ad0216d0b73ba5dd3a540507281da6695f234e0a4e70cf2e1a8f30d4331"
+   },
+   {
+    "name": "README.md",
+    "at": "mac-intel-README.md",
+    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+   },
+   {
+    "name": "saku",
+    "at": "mac-intel-saku",
+    "sha256": "8ebaa9f25cc1e935c558405d196bb99c334267b7609ccea31f23c40021b3c199",
+    "run": true
+   }
+  ]
+ }
+}
