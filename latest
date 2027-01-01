@@ -1,18 +1,13 @@
-5LEY2-ZHOFkUUwSj68i6963z1STGGU3we3gxSk6EGViAoRlBjlCF80SVrpiPRk6B3bVPfIsVNf-TEhl92r0ycA
+6MF-_ghf7YYRnJC2OgXbS5vrauu-0vm-HXZzlASlRekKS56nuR2FW3yVLruuPAYd9345pSPCnTuW-LD90Z9McQ
 {
- "version": "1.3.0",
+ "version": "1.4.0",
  "notes": [
-  "윈도우의 창을 새로 만들었습니다. 브라우저 없이 화면을 직접 그려서 훨씬 빨리 켜지고 메모리를 덜 씁니다. 생김새와 쓰는 법은 그대로입니다.",
-  "오른쪽 작업판과 왼쪽 목록의 경계를 끌어 너비를 바꿀 수 있습니다. 두 번 누르면 원래 너비로 돌아갑니다.",
-  "새 창이 열리지 않는 컴퓨터에서는 저절로 예전 방식의 창이 열립니다.",
-  "AI의 말이 화면에 더 빨리 뜹니다.",
-  "허락 없이 명령이 돌거나 파일이 쓰일 수 있던 드문 틈을 막았습니다.",
-  "휴대폰에서 '모든 명령 허용' 프로젝트의 작업을 되돌리거나 적용할 수 있던 것을 막았습니다.",
-  "멈춘 직후나 한꺼번에 여러 말을 보낼 때, Saku를 끄는 순간에 말이 사라질 수 있던 문제를 고쳤습니다.",
-  "되돌리기가 더 빠르고 정확해졌습니다. 파일의 줄 끝이 그대로이고, 명령으로 바뀐 파일도 알아봅니다.",
-  "지운 작업이 다시 시작되거나 붙인 사진이 남던 문제, 다른 폴더의 Saku를 잘못 끌 수 있던 문제를 고쳤습니다.",
-  "로그인이 풀린 계정에 로그인 단추가 바로 보입니다.",
-  "각진 트랙 디자인은 이제 휴대폰과 브라우저에서만 고를 수 있습니다."
+  "여러 컴퓨터를 이어 쓸 수 있습니다. 왼쪽 아래 '연결'에서 잇고, 일할 컴퓨터를 골라 맡깁니다(두 컴퓨터에 Tailscale 필요)",
+  "휴대폰은 한 번만 연결하면 이어진 컴퓨터가 모두 보입니다",
+  "설정에 '스킬과 플러그인' 화면이 생겼습니다. 회사별로 보고, 켜고 끄고, 추가하고, 스킬 하나를 여러 AI가 함께 씁니다",
+  "컴퓨터를 켤 때 Saku도 함께 켜지게 할 수 있습니다(설정)",
+  "👀 표시는 답이 나오면 사라집니다",
+  "창이 처음에 잠깐 검게 보이던 것과, 업데이트 뒤 새 창이 다른 창 뒤에 열리던 것을 고쳤습니다"
  ],
  "files": {
   "windows": [
@@ -34,7 +29,7 @@
    {
     "name": "README.md",
     "at": "windows-README.md",
-    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
+    "sha256": "c27473f760f802b7b407a9f31a54019077cf4614036f2473625f4b7ee4ecb7c4"
    },
    {
     "name": "WebView2Loader.dll",
@@ -44,18 +39,18 @@
    {
     "name": "saku-cli.exe",
     "at": "windows-saku-cli.exe",
-    "sha256": "83e9bbc06a5df1891889fbb410a0951801062368e6b0b19f733609be0db78a12"
+    "sha256": "00e2735366db8e597a72f189d5d9c82fd635ce085de3d921aec1afa5de3fd50a"
    },
    {
     "name": "saku-window.exe",
     "at": "windows-saku-window.exe",
-    "sha256": "bba5beecba3b1b17bb2dd518df41f0122ab653878e02bb3b2ec14b58d4c4716a",
+    "sha256": "a7c17f86e42f1928db75b22bf17435fe742036911ce024500f24b1957876ef9f",
     "run": true
    },
    {
     "name": "saku.exe",
     "at": "windows-saku.exe",
-    "sha256": "0a18cb769fbbe37551f5a99daa9aa0e1fa8be7fd15d5c252bfd78764adb5231e"
+    "sha256": "974fe17fc1b68ae492a808cae413af2f4fbfd681132d1b4d06956e08622db739"
    },
    {
     "name": "screen/LICENSE",
@@ -87,12 +82,12 @@
    {
     "name": "README.md",
     "at": "linux-README.md",
-    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
+    "sha256": "c27473f760f802b7b407a9f31a54019077cf4614036f2473625f4b7ee4ecb7c4"
    },
    {
     "name": "saku",
     "at": "linux-saku",
-    "sha256": "6a4e5d49eb4d4102cfa4d96d3f17409e12fb159b3392d3c97ec15c3009e9e942",
+    "sha256": "7ebd197cc5c4ce7a1f9c5f69f2d9746b7de87da725d6f3523492d5e9596ffd92",
     "run": true
    }
   ],
@@ -110,12 +105,12 @@
    {
     "name": "README.md",
     "at": "mac-apple-silicon-README.md",
-    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
+    "sha256": "c27473f760f802b7b407a9f31a54019077cf4614036f2473625f4b7ee4ecb7c4"
    },
    {
     "name": "saku",
     "at": "mac-apple-silicon-saku",
-    "sha256": "6ef33f19cfcfeec6174564f9d2de26daa21fcfa9e467bf43649b662766c6ecfc",
+    "sha256": "6efe39b569f5c44a1610a899c76ba508d499f51cd458b348d1e13713db806976",
     "run": true
    }
   ],
@@ -133,12 +128,12 @@
    {
     "name": "README.md",
     "at": "mac-intel-README.md",
-    "sha256": "07221d7c6cad18ae0fbfff1da580084a86b1ca77359a00dd0aba4170b5e1b1d8"
+    "sha256": "c27473f760f802b7b407a9f31a54019077cf4614036f2473625f4b7ee4ecb7c4"
    },
    {
     "name": "saku",
     "at": "mac-intel-saku",
-    "sha256": "300186f2ff1c0cd63d18afe227eee42bf84da8d0ef9ac1ab9060ce68a17f523a",
+    "sha256": "817100c43c246b72026c9559452676e96947e7b66acf34727a26600fd5577383",
     "run": true
    }
   ]
