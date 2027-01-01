@@ -1,13 +1,17 @@
-6MF-_ghf7YYRnJC2OgXbS5vrauu-0vm-HXZzlASlRekKS56nuR2FW3yVLruuPAYd9345pSPCnTuW-LD90Z9McQ
+uABqIeLzcwMIXUJLOnVYEGwzpryjp3TtL2wfcWEPRiNP2D1Ba3VIEN-tQdLfas_ysCxm1hVf7NuyAjtxvRj3Qw
 {
- "version": "1.4.0",
+ "version": "1.4.1",
  "notes": [
-  "여러 컴퓨터를 이어 쓸 수 있습니다. 왼쪽 아래 '연결'에서 잇고, 일할 컴퓨터를 골라 맡깁니다(두 컴퓨터에 Tailscale 필요)",
-  "휴대폰은 한 번만 연결하면 이어진 컴퓨터가 모두 보입니다",
-  "설정에 '스킬과 플러그인' 화면이 생겼습니다. 회사별로 보고, 켜고 끄고, 추가하고, 스킬 하나를 여러 AI가 함께 씁니다",
-  "컴퓨터를 켤 때 Saku도 함께 켜지게 할 수 있습니다(설정)",
-  "👀 표시는 답이 나오면 사라집니다",
-  "창이 처음에 잠깐 검게 보이던 것과, 업데이트 뒤 새 창이 다른 창 뒤에 열리던 것을 고쳤습니다"
+  "보낸 말은 곧바로 시작합니다. 같은 폴더에서 다른 작업이 돌고 있어도, 폴더를 고르지 않아도 됩니다",
+  "기다리거나 막히면 왜 그런지와 무엇을 누르면 되는지가 바로 보이고, 총괄도 바로 알려 줍니다",
+  "일하는 중에도 권한을 바꿀 수 있고, 바꾸면 막혀 있던 작업이 이어집니다",
+  "새 프로젝트의 기본 권한이 '자동'이 되었습니다(지금 프로젝트는 그대로). '자동'을 못 쓰는 Claude Code에서는 전처럼 물어보고 그 까닭을 알려 줍니다",
+  "답 속의 그림과 영상이 대화에 바로 보입니다",
+  "멈춰도 기다리던 말이 사라지지 않습니다. 말마다 바로 보내거나 지울 수 있고, 누르기 전에는 저절로 가지 않습니다",
+  "보낸 사진이 내 말 안에 보입니다",
+  "함께 일하는 작업을 되돌려도 다른 작업이 고친 것은 남습니다",
+  "아주 큰 폴더에서도 바로 시작합니다. 되돌릴 수 없는 폴더는 미리 알려 줍니다",
+  "모델 고르기가 새 작업에서도 잘 보이고, 작업은 가장 새로운 모델로 시작합니다"
  ],
  "files": {
   "windows": [
@@ -39,18 +43,18 @@
    {
     "name": "saku-cli.exe",
     "at": "windows-saku-cli.exe",
-    "sha256": "00e2735366db8e597a72f189d5d9c82fd635ce085de3d921aec1afa5de3fd50a"
+    "sha256": "4d564796deca42511c81d55061598687e569880cc15cdd766d90a41976076abd"
    },
    {
     "name": "saku-window.exe",
     "at": "windows-saku-window.exe",
-    "sha256": "a7c17f86e42f1928db75b22bf17435fe742036911ce024500f24b1957876ef9f",
+    "sha256": "3f055ef65c3fd1f3d7dc99d8f52465472eabd969c91603650241553d5641cc49",
     "run": true
    },
    {
     "name": "saku.exe",
     "at": "windows-saku.exe",
-    "sha256": "974fe17fc1b68ae492a808cae413af2f4fbfd681132d1b4d06956e08622db739"
+    "sha256": "d514c51644abfb67c390a3192faba8df4ad3b586c05314d0597f3a7a1bc63684"
    },
    {
     "name": "screen/LICENSE",
@@ -87,7 +91,7 @@
    {
     "name": "saku",
     "at": "linux-saku",
-    "sha256": "7ebd197cc5c4ce7a1f9c5f69f2d9746b7de87da725d6f3523492d5e9596ffd92",
+    "sha256": "1acb28357d9ef7a26a6f7feaae33f144603beaed407db2f6fd934910bc5144c7",
     "run": true
    }
   ],
@@ -110,7 +114,7 @@
    {
     "name": "saku",
     "at": "mac-apple-silicon-saku",
-    "sha256": "6efe39b569f5c44a1610a899c76ba508d499f51cd458b348d1e13713db806976",
+    "sha256": "76d608cabfcb512d85db45bcaaf054825d6bc454ccccb2607e954558b4b9452a",
     "run": true
    }
   ],
@@ -133,7 +137,7 @@
    {
     "name": "saku",
     "at": "mac-intel-saku",
-    "sha256": "817100c43c246b72026c9559452676e96947e7b66acf34727a26600fd5577383",
+    "sha256": "3bf2a6908d803695c8e683ffa1aa9080074837a7a2fe13eea4ea8615dde8f425",
     "run": true
    }
   ]
