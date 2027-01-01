@@ -1,12 +1,13 @@
-idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtTwZnFTg
+ZgV7Isdbh52ewKdstRKGXGGMASO_x-4imCEiyCWKBSJrcOkXFci_ddtjs9vBg1_XzV40xqpB9ohYbzUdjQAaMA
 {
- "version": "1.2.1",
+ "version": "1.2.2",
  "notes": [
-  "앱 안에서 업데이트합니다. 다음부터는 다시 설치하지 않아도 됩니다.",
-  "작업이 끝나거나 답이 필요할 때 휴대폰으로 알림을 받습니다. (Tailscale 필요)",
-  "다음에 시킬 만한 말이 빈 입력칸에 흐리게 나오고, Tab을 누르면 채워집니다.",
-  "휴대폰을 접거나 펼쳐도 쓰던 글과 보던 자리가 그대로입니다.",
-  "영상처럼 큰 파일이 많은 폴더에서 작업이 빨리 시작됩니다."
+  "프로젝트를 삭제하거나 작업을 되돌릴 때 내 파일이 함께 사라질 수 있던 문제를 고쳤습니다.",
+  "'읽기만'으로 둔 프로젝트의 권한이 저절로 풀리던 문제를 고쳤습니다.",
+  "멈춘 작업이 다시 시작되거나 끝난 작업이 계속 기다리던 문제를 고쳤습니다.",
+  "총괄이 묻는 것이 화면에 나오고, 작업에 바로 한 말의 답도 총괄 대화에 나옵니다.",
+  "보내는 사이에 이어 적은 글이 지워지지 않습니다.",
+  "Program Files 폴더에 두어도 앱 안에서 업데이트할 수 있습니다."
  ],
  "files": {
   "windows": [
@@ -28,7 +29,7 @@ idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtT
    {
     "name": "README.md",
     "at": "windows-README.md",
-    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
    },
    {
     "name": "WebView2Loader.dll",
@@ -38,12 +39,12 @@ idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtT
    {
     "name": "saku-cli.exe",
     "at": "windows-saku-cli.exe",
-    "sha256": "825fff36420ac0ba4a223d3fa485545cf6f5a67b8d22b53dd9874a4a9e34de56"
+    "sha256": "52745db8b9e294a919c49aecc62d18a30e22356244034ccdb383cee83c60a9c7"
    },
    {
     "name": "saku.exe",
     "at": "windows-saku.exe",
-    "sha256": "390550547e98aae5b8ec8ef6368f5bc8eb34c3d94898be0685c82be37b9fd86e"
+    "sha256": "ee65d928d32b17948006b3393c44c0b62b29632dfe26b892ead5a2c069ac55eb"
    },
    {
     "name": "screen/LICENSE",
@@ -75,12 +76,12 @@ idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtT
    {
     "name": "README.md",
     "at": "linux-README.md",
-    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
    },
    {
     "name": "saku",
     "at": "linux-saku",
-    "sha256": "690dbbcc3aa2e83b10073c3522a795efd09e59efe825d4820cb88a0c712495e1",
+    "sha256": "93f90dafd0aac9d763643a1e9b42fd253ada36a10b126269fe89185c873dfc6e",
     "run": true
    }
   ],
@@ -98,12 +99,12 @@ idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtT
    {
     "name": "README.md",
     "at": "mac-apple-silicon-README.md",
-    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
    },
    {
     "name": "saku",
     "at": "mac-apple-silicon-saku",
-    "sha256": "e70ad02ac89f03bdd950f3c08f858575f2cddf309e14ff4b7ffe2b2c6f544406",
+    "sha256": "3aeabe5ee6171d60efce06b526264df02bc19c04e7c526c377c7833c244770cf",
     "run": true
    }
   ],
@@ -121,12 +122,12 @@ idXpeqexNHZ6MpegFNAzVT46xXuMTmT33hVrVawSIxrP05F8ktkFyJjh_Ly0b8gpV74YWTCl6tt95mtT
    {
     "name": "README.md",
     "at": "mac-intel-README.md",
-    "sha256": "af27c72bbcc2a8e765c195b920223758bd4f83000ccbf7bbc3ca89f6b7e589b1"
+    "sha256": "934dc9faee1aefb91bd246e23703eaf3a9084dd7dfff9432b62676b2d614856c"
    },
    {
     "name": "saku",
     "at": "mac-intel-saku",
-    "sha256": "8ebaa9f25cc1e935c558405d196bb99c334267b7609ccea31f23c40021b3c199",
+    "sha256": "0f4a232f0d1ff543f7add98929b92d13718405691ac782e78532644d5d3104f6",
     "run": true
    }
   ]
